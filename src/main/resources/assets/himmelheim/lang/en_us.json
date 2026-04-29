@@ -1,0 +1,13 @@
+{
+  "itemGroup.himmelheim": "Example Mod Tab",
+  "block.himmelheim.example_block": "Example Block",
+  "item.himmelheim.example_item": "Example Item",
+
+  "himmelheim.configuration.title": "Himmelheim Configs",
+  "himmelheim.configuration.section.himmelheim.common.toml": "Himmelheim Configs",
+  "himmelheim.configuration.section.himmelheim.common.toml.title": "Himmelheim Configs",
+  "himmelheim.configuration.items": "Item List",
+  "himmelheim.configuration.logDirtBlock": "Log Dirt Block",
+  "himmelheim.configuration.magicNumberIntroduction": "Magic Number Text",
+  "himmelheim.configuration.magicNumber": "Magic Number"
+}
